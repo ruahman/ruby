@@ -1,13 +1,10 @@
 # require 'pry'
-require 'pry-byebug'
 
-def addTwoDigits(n)
-  binding.pry
-  s = n.to_s
+def add_two_digits(number)
+  s = number.to_s
   res = 0
   s.each_char { |c| res += c.to_i }
   res + res
 end
 
-binding.pry
-puts addTwoDigits(29)
+puts add_two_digits(29)
