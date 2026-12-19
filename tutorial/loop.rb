@@ -6,6 +6,13 @@ while i < 10
   i += 1
 end
 
+i = 0
+puts "until 1 == 10"
+until i == 10
+  puts i
+  i += 1
+end
+
 array = [1, 2, 3, 4, 5]
 
 array.each do |x|
@@ -20,7 +27,7 @@ end
 
 hash = {
   one: {
-    foo: 'bar'
+    # foo: 'bar'
   },
   two: {
     foo: 'bar'

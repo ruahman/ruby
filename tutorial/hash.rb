@@ -1,35 +1,34 @@
 states = {
-    :Illinois => "IL",
-    "New York" => "NY"
+  :Illinois => 'IL',
+  'New York' => 'NY'
 }
 
 p states[:Illinois]
 
-
-testA = {
-    :foo => "bar",
-    :hello => "world"
+test_a = {
+  foo => 'bar',
+  hello => 'world'
 }
 
-p testA.invert
+p test_a.invert
 
-testB = {
-    :test => "joe",
-    :rant => "java"
+test_b = {
+  test => 'joe',
+  rant => 'java'
 }
 
-p testA.merge(testB)
+p test_a.merge(test_b)
 
-p testA.to_a
+p test_a.to_a
 
-p testA.keys
+p test_a.keys
 
-p testA.values
+p test_a.values
 
 testA.each_key do |x|
-    puts x
+  puts x
 end
 
-testA.each do |key, val| 
-    puts "#{key}:#{val}"
+testA.each do |key, val|
+  puts "#{key}:#{val}"
 end

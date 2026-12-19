@@ -1,16 +1,17 @@
 
-def get_day(day){
+def get_day(day)
+  day_name = 'nothing'
 
-    day_name = ""
+  case day
+  when 'mon'
+    day_name = 'monday'
+  when 'tues'
+    day_name = 'tuesday'
+  else
+    day_name = 'nothing left'
+  end
 
-    case(day)
-    when "mon"
-        day_name = "monday"
-    when "tues"
-        day_name = "tuesday"
-    else 
-        day_name = "nothing left"
-    end
+  day_name
+end
 
-    day_name
-}
+puts get_day('mon')

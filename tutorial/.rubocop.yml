@@ -9,8 +9,15 @@
 #
 # See https://docs.rubocop.org/rubocop/configuration
 
-Style/FrozenStringLiteralComment:
+
+Naming/VariableName
   Enabled: false
 
-Style/CombinableLoops:
+Style/ConditionalAssignment
+  Enabled: false
+
+Style/For
+  Enabled: false
+
+Style/SymbolProc
   Enabled: false
