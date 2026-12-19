@@ -1,11 +1,7 @@
 require 'pp'
 
 class Car
-  @name
-  @model
-  @make
-
-  def initialize(name,model,make)
+  def initialize(name, model, make)
     @name = name
     @model = model
     @make = make
@@ -14,14 +10,14 @@ class Car
   def setName(name)
     @name = name
   end
-  
-  def getName()
+
+  def getName
     puts "Car name #{@name}"
   end
 end
 
-car1 = Car.new('cross','suv','toyota')
-car1.getName()
+car1 = Car.new('cross', 'suv', 'toyota')
+car1.getName
 
 class Book
   attr_accessor :title, :author, :pages
