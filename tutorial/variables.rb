@@ -1,9 +1,9 @@
-name = 'Diego'
+name = "Diego"
 num = 123
 cond = true
 puts name, num, cond
 
-puts 'enter name:'
+puts "enter name:"
 name = gets.chomp
 puts "Hell #{name}"
 

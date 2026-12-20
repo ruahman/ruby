@@ -20,6 +20,9 @@ Style/SlicingWithRange:
 Style/FrozenStringLiteralComment:
   Enabled: false
 
+Style/EmptyLiteral:
+  Enabled: false
+
 Naming/MethodName:
   Enabled: false
 
@@ -36,4 +39,7 @@ Style/SymbolProc:
   Enabled: false
 
 Naming/VariableName:
+  Enabled: false
+
+Lint/RedundantSplatExpansion:
   Enabled: false
